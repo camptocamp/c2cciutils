@@ -59,6 +59,10 @@ RUN --mount=type=cache,target=/root/.cache \
     && python3 -m compileall -q /app/c2cciutils
 
 ENV PATH=/root/.local/bin:$PATH
-RUN git config --global --add safe.directory /src
+# The system level is used instead of the global one to apply to every user, including the www-data user used below
+RUN git config --system --add safe.directory /src
 WORKDIR /src
 VOLUME /src
+
+# Run as the www-data user instead of root (Trivy DS-0002)
+USER www-data
