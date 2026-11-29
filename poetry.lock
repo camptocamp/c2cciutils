@@ -1004,16 +1004,6 @@ rtd = ["attrs", "myst-parser", "pyyaml", "sphinx", "sphinx-copybutton", "sphinx-
 testing = ["coverage", "pytest", "pytest-cov", "pytest-regressions"]
 
 [[package]]
-name = "markdown-table"
-version = "2020.12.3"
-description = "markown table generator"
-optional = false
-python-versions = "*"
-files = [
-    {file = "markdown-table-2020.12.3.tar.gz", hash = "sha256:df0de8e86d14183b1dab61aaa5a78ad683f8f7ca7dddda182ecbd403b321193f"},
-]
-
-[[package]]
 name = "mccabe"
 version = "0.7.0"
 description = "McCabe checker, plugin for flake8"
@@ -2364,4 +2354,4 @@ publish-plugins = []
 [metadata]
 lock-version = "2.0"
 python-versions = ">=3.10,<4.0"
-content-hash = "9fb7f3070e32a167e8bdfae84c3a30a5c5d007bdca4a13a8737dd6e0664d03db"
+content-hash = "2aedbafb2f44f75124fb9330c0d25671f4842e981bc301174e821fe767a1b146"
