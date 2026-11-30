@@ -1120,16 +1120,6 @@ docs = ["mdx_gh_links (>=0.2)", "mkdocs (>=1.6)", "mkdocs-gen-files", "mkdocs-li
 testing = ["coverage", "pyyaml"]
 
 [[package]]
-name = "markdown-table"
-version = "2020.12.3"
-description = "markown table generator"
-optional = false
-python-versions = "*"
-files = [
-    {file = "markdown-table-2020.12.3.tar.gz", hash = "sha256:df0de8e86d14183b1dab61aaa5a78ad683f8f7ca7dddda182ecbd403b321193f"},
-]
-
-[[package]]
 name = "MarkupSafe"
 version = "2.1.1"
 description = "Safely add untrusted strings to HTML/XML markup."
@@ -2966,4 +2956,4 @@ publish = ["google-api-python-client", "google-auth-httplib2", "google-auth-oaut
 [metadata]
 lock-version = "2.0"
 python-versions = ">=3.10,<3.13"
-content-hash = "e4f12462fde6c2dea485ced741ed3f755599b38f0aabb21a44a2bc3626c47923"
+content-hash = "9a906267b9a41ac31cbdfd084ac5d71159eb6ea36d75a80ee3816810bb659301"
