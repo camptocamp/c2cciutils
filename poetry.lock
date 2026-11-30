@@ -893,16 +893,6 @@ docs = ["mdx_gh_links (>=0.2)", "mkdocs (>=1.6)", "mkdocs-gen-files", "mkdocs-li
 testing = ["coverage", "pyyaml"]
 
 [[package]]
-name = "markdown-table"
-version = "2020.12.3"
-description = "markown table generator"
-optional = false
-python-versions = "*"
-files = [
-    {file = "markdown-table-2020.12.3.tar.gz", hash = "sha256:df0de8e86d14183b1dab61aaa5a78ad683f8f7ca7dddda182ecbd403b321193f"},
-]
-
-[[package]]
 name = "mccabe"
 version = "0.6.1"
 description = "McCabe checker, plugin for flake8"
@@ -2145,4 +2135,4 @@ publish-plugins = []
 [metadata]
 lock-version = "2.0"
 python-versions = ">=3.9.2,<4.0"
-content-hash = "ef08ca4c31464f3099079a7159fcebbc0358c2dd4d9dd829ca7e293f74df62a2"
+content-hash = "f9cae285abca6dd1c620d024da0481ab1ea37bb34beb300a9e13c178195ac279"
