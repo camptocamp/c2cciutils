@@ -68,7 +68,6 @@ c2cciutils-docker-versions-update = "c2cciutils.scripts.docker_versions_update:m
 
 [tool.poetry.dependencies]
 python = ">=3.9.2,<4.0"
-markdown-table = "2020.12.3"
 python-magic = "0.4.27"
 requests = "2.32.5"
 Markdown = "3.8.1"
