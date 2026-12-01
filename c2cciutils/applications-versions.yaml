@@ -1,2 +1,2 @@
 # https://docs.renovatebot.com/modules/datasource/#github-releases-datasource
-postgresql: 18.12.25 # helm - https://charts.bitnami.com/bitnami
+postgresql: 18.12.26 # helm - https://charts.bitnami.com/bitnami
