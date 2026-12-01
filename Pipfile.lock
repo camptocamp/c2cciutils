@@ -445,13 +445,6 @@
             "markers": "python_version >= '3.8'",
             "version": "==3.0.0"
         },
-        "markdown-table": {
-            "hashes": [
-                "sha256:df0de8e86d14183b1dab61aaa5a78ad683f8f7ca7dddda182ecbd403b321193f"
-            ],
-            "index": "pypi",
-            "version": "==2020.12.3"
-        },
         "mdurl": {
             "hashes": [
                 "sha256:84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8",
