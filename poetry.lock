@@ -751,16 +751,6 @@ rtd = ["jupyter_sphinx", "mdit-py-plugins", "myst-parser", "pyyaml", "sphinx", "
 testing = ["coverage", "pytest", "pytest-cov", "pytest-regressions"]
 
 [[package]]
-name = "markdown-table"
-version = "2020.12.3"
-description = "markown table generator"
-optional = false
-python-versions = "*"
-files = [
-    {file = "markdown-table-2020.12.3.tar.gz", hash = "sha256:df0de8e86d14183b1dab61aaa5a78ad683f8f7ca7dddda182ecbd403b321193f"},
-]
-
-[[package]]
 name = "mccabe"
 version = "0.7.0"
 description = "McCabe checker, plugin for flake8"
@@ -1644,19 +1634,18 @@ jeepney = ">=0.6"
 
 [[package]]
 name = "security-md"
-version = "0.2.3"
+version = "1.0.1"
 description = "Common utilities for Camptocamp CI"
 optional = false
 python-versions = ">=3.9"
 files = [
-    {file = "security_md-0.2.3-py3-none-any.whl", hash = "sha256:e95e454d7c7b9786a7af16c8d5fa657cdad575d76b74c69d4b1f3f88548bbd82"},
-    {file = "security_md-0.2.3.tar.gz", hash = "sha256:cc766d03b01d1f5e49ed616480cc5f92469eb5e278466f71066b7acbd011adad"},
+    {file = "security_md-1.0.1-py3-none-any.whl", hash = "sha256:f5bdc439c8af9aa5126d80128b9dbe1ad00e03efbf69cda6f49e7d5b3de0b353"},
+    {file = "security_md-1.0.1.tar.gz", hash = "sha256:e16bfe559c7cf645995f47ee8065d5a78d721667cc1e4df9acd5f019bd3a165b"},
 ]
 
 [package.dependencies]
 defusedxml = ">=0.0.0,<1.0.0"
 markdown = ">=3.0,<4.0"
-markdown-table = ">=2020.0.0,<2021.0.0"
 
 [[package]]
 name = "semver"
@@ -1899,4 +1888,4 @@ version = ["multi-repo-automation"]
 [metadata]
 lock-version = "2.0"
 python-versions = ">=3.9,<4.0"
-content-hash = "21797195569d83e889ac63761a6a2a0698308cbd8f391f86c0ebf81d13a1db22"
+content-hash = "1e9e78eeacca8963e58d5ea83cfd49c749e7ac14a8728502545bf8e646575b95"
