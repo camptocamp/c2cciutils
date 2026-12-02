@@ -30,8 +30,8 @@ camptocamp/c2cciutils:latest:
   ubuntu_24_04/gcc-13-x86-64-linux-gnu: 13.3.0-6ubuntu2~24.04.1
   ubuntu_24_04/gcc-14-base: 14.2.0-4ubuntu2~24.04.1
   ubuntu_24_04/gcc-x86-64-linux-gnu: 4:13.2.0-7ubuntu1
-  ubuntu_24_04/git: 1:2.43.0-1ubuntu7.4
-  ubuntu_24_04/git-man: 1:2.43.0-1ubuntu7.4
+  ubuntu_24_04/git: 1:2.43.0-1ubuntu7.5
+  ubuntu_24_04/git-man: 1:2.43.0-1ubuntu7.5
   ubuntu_24_04/gnupg: 2.4.4-2ubuntu17.6
   ubuntu_24_04/gnupg-utils: 2.4.4-2ubuntu17.6
   ubuntu_24_04/gpg: 2.4.4-2ubuntu17.6
@@ -114,7 +114,7 @@ camptocamp/c2cciutils:latest:
   ubuntu_24_04/libmpfr6: 4.2.1-1build1.1
   ubuntu_24_04/libncursesw6: 6.4+20240113-1ubuntu2.2
   ubuntu_24_04/libnettle8t64: 3.9.1-2.2build1.1
-  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.4
+  ubuntu_24_04/libnghttp2-14: 1.59.0-1ubuntu0.5
   ubuntu_24_04/libnpth0t64: 1.6-3.1build1
   ubuntu_24_04/libp11-kit0: 0.25.3-4ubuntu2.2
   ubuntu_24_04/libpam-modules: 1.5.3-5ubuntu5.7
