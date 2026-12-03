@@ -4,6 +4,7 @@ The package setup.
 
 import configparser
 import os
+import re
 import site
 import sys
 
@@ -12,6 +13,14 @@ from setuptools import find_packages, setup
 site.ENABLE_USER_SITE = "--user" in sys.argv
 
 VERSION = os.environ.get("VERSION", "1.0")
+# For non released builds (feature branch, pull request) tag-publish sets VERSION to the
+# branch or pull request name, which is not a valid PEP 440 version and makes twine check
+# fail. Convert such values to a valid local development version.
+if not re.match(
+    r"^\d+(\.\d+)*((a|b|rc|\.dev|\.post)\d+)*(\+[0-9A-Za-z.]+)?$",
+    VERSION,
+):
+    VERSION = "0.0.0.dev0+" + (re.sub(r"[^0-9A-Za-z.]+", ".", VERSION).strip(".") or "local")
 HERE = os.path.abspath(os.path.dirname(__file__))
 
 config = configparser.ConfigParser()
