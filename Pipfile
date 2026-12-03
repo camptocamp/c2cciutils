@@ -5,7 +5,6 @@ name = "pypi"
 
 [packages]
 safety = "==1.10.3"
-markdown-table = "==2020.12.3"
 python-magic = "==0.4.27"
 requests = "==2.32.5"
 Markdown = "==3.8.1"
