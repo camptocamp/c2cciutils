@@ -1,5 +1,5 @@
 {
-  extends: ['config:base'],
+  extends: ['config:recommended'],
   timezone: 'Europe/Zurich',
   schedule: 'on the first day of the month',
   labels: ['dependencies'],
@@ -8,9 +8,10 @@
   prHourlyLimit: 0,
   prConcurrentLimit: 0,
   lockFileMaintenance: { enabled: true, automerge: true, schedule: 'on the first day of the month' },
-  regexManagers: [
+  customManagers: [
     {
-      fileMatch: ['^.pre-commit-config.yaml$'],
+      customType: 'regex',
+      managerFilePatterns: ['/^.pre-commit-config.yaml$/'],
       matchStrings: [" +- '?(?<depName>[^' @=]+)(@|==)(?<currentValue>[^' @=]+)'? # (?<datasource>.+)"],
     },
   ],
