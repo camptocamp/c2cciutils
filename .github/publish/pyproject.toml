@@ -7,7 +7,7 @@ name = "Publish"
 version = "0.0.0"
 requires-python = ">=3.11"
 dependencies = [
-    "tag-publish[pypi]==1.4.3",
+    "tag-publish[pypi]==1.4.4",
     "poetry==1.6.1",
     "poetry-dynamic-versioning[plugin]==0.21.5",
 ]
