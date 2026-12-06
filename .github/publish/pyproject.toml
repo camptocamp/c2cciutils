@@ -7,5 +7,5 @@ name = "Publish"
 version = "0.0.0"
 requires-python = ">=3.12"
 dependencies = [
-    "tag-publish[pypi]==1.4.3",
+    "tag-publish[pypi]==1.4.4",
 ]
