@@ -1,4 +1,4 @@
-c2cciutils==1.1.67
+c2cciutils==1.1.76
 cryptography>=46.0.7 # not directly required, pinned by Snyk to avoid a vulnerability
 requests>=2.32.5 # not directly required, pinned by Snyk to avoid a vulnerability
 setuptools>=82.0.1 # not directly required, pinned by Snyk to avoid a vulnerability
