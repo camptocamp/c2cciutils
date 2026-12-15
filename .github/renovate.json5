@@ -57,6 +57,16 @@
       matchDepNames: ['pyyaml'],
       allowedVersions: '<6.0.4',
     },
+    /**
+     * On the branches that still support Python 3.9 (1.1, 1.2, 1.4, 1.6) don't upgrade requests to
+     * 2.33+, it requires Python >= 3.10 and the lock file can no longer be generated, see
+     * https://github.com/camptocamp/c2cciutils/pull/3795.
+     */
+    {
+      matchBaseBranches: ['1.1', '1.2', '1.4', '1.6'],
+      matchDepNames: ['requests'],
+      allowedVersions: '<2.33',
+    },
     /** On branch 1.3 don't upgrade poetry-plugin-tweak-dependencies-version */
     {
       matchBaseBranches: ['1.3'],
@@ -77,11 +87,6 @@
       matchBaseBranches: ['1.1'],
       matchDepNames: ['setuptools'],
       allowedVersions: '<83',
-    },
-    {
-      matchBaseBranches: ['1.1'],
-      matchDepNames: ['requests'],
-      allowedVersions: '<2.33',
     },
     {
       matchBaseBranches: ['1.1'],
