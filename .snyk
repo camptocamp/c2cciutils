@@ -6,4 +6,8 @@ ignore:
     - '*':
         reason: not compatible with used Python version
         created: 2026-10-28T16:05:59.000Z
+  SNYK-PYTHON-REQUESTS-15763443:
+    - '*':
+        reason: Fix (requests 2.33.0, CVE-2026-25645) requires Python >=3.10, used Python not supported
+        created: 2026-12-16T19:16:28.000Z
 patch: {}
