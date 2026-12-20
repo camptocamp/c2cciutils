@@ -1153,7 +1153,7 @@ dependencies = [
 requires-dist = [
     { name = "poetry", specifier = "==1.8.5" },
     { name = "poetry-dynamic-versioning", extras = ["plugin"], specifier = "==0.21.5" },
-    { name = "tag-publish", extras = ["pypi"], specifier = "==1.5.1" },
+    { name = "tag-publish", extras = ["pypi"], specifier = "==1.6.0" },
 ]
 
 [[package]]
@@ -1736,7 +1736,7 @@ wheels = [
 
 [[package]]
 name = "tag-publish"
-version = "1.5.1"
+version = "1.6.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "githubkit" },
@@ -1744,9 +1744,9 @@ dependencies = [
     { name = "pyyaml" },
     { name = "security-md" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/bd/ff/b61aa87e44ad126b140854b49fbbb3805511b35a28c2fbf6404f089af3a2/tag_publish-1.5.1.tar.gz", hash = "sha256:52b955ac95939740009e4991e0a41daadfb7385f63cb3d036c123cf5555f3bf1", size = 36994, upload-time = "2026-12-06T18:30:16.708Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/44/6f/0bf28cdc6cc67124afc39bb582fa17d8360920c48bf5935923413308dfc4/tag_publish-1.6.0.tar.gz", hash = "sha256:683f92e1d6d2a5325ecf97ce0509c57892e8ca23483c6eded594f6e58c72f76e", size = 43485, upload-time = "2026-12-15T10:14:53.86Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/e9/b0/1aacbc05817e2e1e65c0b5d304786142034968f9efa4ac7042138c2facad/tag_publish-1.5.1-py3-none-any.whl", hash = "sha256:1d3dfe406ac51b56c20153f9576dffc3772cbd05be7b9aefdf51602c30e1da73", size = 36232, upload-time = "2026-12-06T18:30:15.551Z" },
+    { url = "https://files.pythonhosted.org/packages/36/77/682531f11a9d8ceefdea53f0acad61e8d80a55c81089d1512ecd746006f2/tag_publish-1.6.0-py3-none-any.whl", hash = "sha256:bea078468947bc26e017f66398f99812a7fb26fe288694b6bdaee6e516964f63", size = 43027, upload-time = "2026-12-15T10:14:52.658Z" },
 ]
 
 [package.optional-dependencies]
